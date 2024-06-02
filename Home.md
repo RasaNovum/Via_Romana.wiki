@@ -1,4 +1,4 @@
-# Welcome to the Via_Romana wiki!
+# Welcome to the Via Romana wiki!
 
 ### Add blocks as valid path blocks using KubeJS:
 ```js
