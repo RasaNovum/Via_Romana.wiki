@@ -9,7 +9,7 @@
 ## Config
 ### Allowed Blocks
 - Valid Block Tags
-  - A comma separated list of accepted block tags for path (eg. "minecraft:mineable/pickaxe")
+  - A comma separated list of accepted block tags for path (eg. "via_romana:path_block, minecraft:mineable/pickaxe")
 - Valid Block IDs
   - A comma separated list of accepted block IDs for path (eg. "minecraft:diamond_block, minecraft:gold_block")
 - Valid Block Strings
