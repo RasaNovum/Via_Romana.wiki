@@ -15,6 +15,9 @@
 - Valid Block Strings
   - A comma separated list of text that, if a block name or mod name contains that text, will be considered a path block (eg. "diamond, gold, create" will target all blocks containing the string "diamond" and "gold", as well as every create block)
 
+### Default Infrastructure Blocks:
+Primarily: planks, slabs, stairs, walls, bricks (all variants), cobblestone (all variants), dirt path
+
 
 ## KubeJS
 ### Add blocks as valid path blocks:
@@ -46,8 +49,3 @@ event.removeAllTagsFrom('via_romana:path_block')
 
 ### Note:
 As of v1.2, `forge:via_romana_path_block` has been renamed to `via_romana:path_block`, this must be updated in any external scripting such as KubeJS
-
-## Configuration
-### Default Infrastructure Blocks:
-
-Primarily: planks, slabs, stairs, walls, bricks (all variants), cobblestone (all variants), dirt path
