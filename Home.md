@@ -1,10 +1,11 @@
 # Welcome to the Via Romana wiki!
 
-## Pathing
+## The Basics
 - For a path to be valid, you must hit a certain threshold of **infrastructure blocks**. If your path has too many natural blocks it will not be valid.
 - You will be able to link any two unlinked signs across a distance if the path connecting them is valid. To link a sign, **sneak & punch** the sign you want to link from, then **sneak & punch** the sign you want to link to.
 - You are able to break any linked sign by **sneak & punching** it. This will automatically unlink the sign it was linked to.
-- If there is any issues with the path, an warning will be displayed. If the path is valid, the signs will be linked upon finishing. To teleport between two linked signs, **punch** a linked sign, you will be teleported to the other linked sign.
+- If there is any issues with the path, an warning will be displayed. If the path is valid, the signs will be linked upon finishing.
+- To fast-travel between two linked signs, **punch** a linked sign, you will be transported to the connected linked sign.
 
 ## Config
 ### Allowed Blocks
