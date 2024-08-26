@@ -2,9 +2,9 @@
 
 ## Pathing
 - For a path to be valid, you must hit a certain threshold of **infrastructure blocks**. If your path has too many natural blocks it will not be valid.
-- You will be able to link any two unlinked signs across any distance if the path connecting them is valid. To link a sign, **sneak & punch** the sign you want to link from, then **sneak & punch** the sign you want to link to.
+- You will be able to link any two unlinked signs across a distance if the path connecting them is valid. To link a sign, **sneak & punch** the sign you want to link from, then **sneak & punch** the sign you want to link to.
+- You are able to break any linked sign by **sneak & punching** it. This will automatically unlink the sign it was linked to.
 - If there is any issues with the path, an warning will be displayed. If the path is valid, the signs will be linked upon finishing. To teleport between two linked signs, **punch** a linked sign, you will be teleported to the other linked sign.
-- To break linked signs, either unlink them first and destroy them while standing, or sneak & destroy the sign you want to break. If using a supplementaries sign post, you would need to either link both signs or unlink both signs to break the block as it cannot be broken while partially linked.
 
 ## Config
 ### Allowed Blocks
