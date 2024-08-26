@@ -48,6 +48,6 @@ event.removeAllTagsFrom('via_romana:path_block')
 ```
 
 ### Note:
-As of v1.2, `forge:via_romana_path_block` has been renamed to `via_romana:path_block`, this must be updated in any external scripting such as KubeJS
+As of v1.2, `forge:via_romana_path_block` has been renamed to `via_romana:path_block`, this must be updated in any external scripting such as KubeJS and your config file may need to be regenerated
 
 Wiki only reflects current version of mod, information may not be accurate for builds of a previous Minecraft or mod version
