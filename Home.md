@@ -17,7 +17,7 @@
   - A comma separated list of text that, if a block name or mod name contains that text, will be considered a path block (eg. "diamond, gold, create" will target all blocks containing the string "diamond" and "gold", as well as every create block)
 
 ### Default Infrastructure Blocks:
-Primarily: planks, slabs, stairs, walls, bricks (all variants), cobblestone (all variants), dirt path
+Primarily: planks, slabs, stairs, walls, bricks (all variants), dirt path
 
 
 ## KubeJS
