@@ -17,7 +17,7 @@
   - A comma separated list of text that, if a block name or mod name contains that text, will be considered a path block (eg. "diamond, gold, create" will target all blocks containing the string "diamond" and "gold", as well as every create block)
 
 ### Default Infrastructure Blocks:
-Primarily: planks, slabs, stairs, walls, bricks (all variants), dirt path
+Primarily: planks, slabs, stairs, bricks (all variants), dirt path, crafted mod blocks
 
 
 ## KubeJS
@@ -48,7 +48,20 @@ ServerEvents.tags('block', event => {
 event.removeAllTagsFrom('via_romana:path_block')
 ```
 
+### Add a block as a valid warp sign:
+```js
+ServerEvents.tags('item', event => { // despite being an item event / tag, only items with block forms can be used
+    const warp_array = ['minecraft:oak_fence', 'modid:a_sign_block']
+
+    warp_array.forEach(block => {
+        event.add('via_romana:warp_sign', block)
+    })
+})
+```
+
 ### Note:
 As of v1.2, `forge:via_romana_path_block` has been renamed to `via_romana:path_block`, this must be updated in any external scripting such as KubeJS and your config file may need to be regenerated
+
+As of v1.3 the valid sign **item** tag is `via_romana:warp_sign`
 
 Wiki only reflects current version of mod, information may not be accurate for builds of a previous Minecraft or mod version
