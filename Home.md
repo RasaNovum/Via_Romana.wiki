@@ -1,5 +1,9 @@
 # Welcome to the Via Romana wiki!
 
+> [!WARNING]
+> This wiki is under maintenence and does not reflect the changes in v3.0.0
+
+
 ## The Basics
 - For general usage, check the included Tutorial inside the `Charting Map` item.
 - For a path to be valid, you must hit a certain threshold of **infrastructure blocks**. If your path has too many natural blocks it will not be valid.
